@@ -10,6 +10,7 @@ I study software engineering at 1337 (42 Network) in Morocco. My project experie
 | --- | --- |
 | [ft_irc](https://github.com/el-ouajid/FT_IRC) | C++98 IRC server with TCP networking, channel management and messaging. |
 | TaskFlow (team project) | Collaborative work-management platform. My backend contributions include real-time communication, Prisma ORM integration, notifications and analytics. |
+| [Inception](https://github.com/el-ouajid/Inception) | Containerized infrastructure with Docker Compose, Nginx, WordPress, PHP-FPM and MariaDB. |
 | [MiniShell](https://github.com/el-ouajid/MiniShell) | Unix shell in C, covering parsing, process execution, pipes and redirections. |
 | [Cub3D](https://github.com/el-ouajid/Cub3D) | C raycasting engine with map validation and MiniLibX graphics. |
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | Interprocess communication using POSIX signals. |
