@@ -11,7 +11,7 @@ On **TaskFlow**, a team work-management platform, I contributed to real-time bac
 | [ft_irc](https://github.com/el-ouajid/FT_IRC) | A C++98 IRC server that manages TCP connections, client registration, channels, and messages. |
 | [MiniShell](https://github.com/el-ouajid/MiniShell) | A collaborative Unix shell in C with command parsing, environment expansion, pipelines, and redirections. |
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | A pair of C programs that transmit text between local processes using POSIX signals. |
-| [Cub3D](https://github.com/el-ouajid/Cub3D) | A C raycaster that validates tile maps and renders textured walls with MiniLibX. |
+| [Push Swap](https://github.com/el-ouajid/push-swap) | A sorting program in C that orders integers using two stacks and a restricted set of operations. |
 
 [Browse my 42 project portfolio](https://github.com/el-ouajid/42-cursus)
 
