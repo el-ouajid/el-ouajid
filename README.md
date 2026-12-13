@@ -1,30 +1,25 @@
 # Mohamed Amine EL OUAJID
 
-**Software Engineering Student | Backend & Systems Programming**
+I'm a software engineering student at 1337 (42 Network) in Morocco, focused on backend development and systems programming.
 
-I study software engineering at 1337 (42 Network) in Morocco. My project experience spans backend services, network programming, Unix systems and containerized infrastructure.
+On **TaskFlow**, a team work-management platform, I contributed to real-time backend communication, Prisma integration, notifications, and analytics. In my systems coursework, I've worked with TCP sockets, Unix processes, POSIX signals, and Docker Compose.
 
 ## Selected projects
 
-| Project | Description |
+| Project | What to look at |
 | --- | --- |
-| [ft_irc](https://github.com/el-ouajid/FT_IRC) | C++98 IRC server with TCP networking, channel management and messaging. |
-| TaskFlow (team project) | Collaborative work-management platform. My backend contributions include real-time communication, Prisma ORM integration, notifications and analytics. |
-| [Inception](https://github.com/el-ouajid/Inception) | Containerized infrastructure with Docker Compose, Nginx, WordPress, PHP-FPM and MariaDB. |
-| [MiniShell](https://github.com/el-ouajid/MiniShell) | Unix shell in C, covering parsing, process execution, pipes and redirections. |
-| [Cub3D](https://github.com/el-ouajid/Cub3D) | C raycasting engine with map validation and MiniLibX graphics. |
-| [Minitalk](https://github.com/el-ouajid/Minitalk) | Interprocess communication using POSIX signals. |
+| [ft_irc](https://github.com/el-ouajid/FT_IRC) | A C++98 IRC server that manages TCP connections, client registration, channels, and messages. |
+| [MiniShell](https://github.com/el-ouajid/MiniShell) | A collaborative Unix shell in C with command parsing, environment expansion, pipelines, and redirections. |
+| [Minitalk](https://github.com/el-ouajid/Minitalk) | A pair of C programs that transmit text between local processes using POSIX signals. |
+| [Cub3D](https://github.com/el-ouajid/Cub3D) | A C raycaster that validates tile maps and renders textured walls with MiniLibX. |
 
-[Explore my 42 project portfolio](https://github.com/el-ouajid/42-cursus)
+[Browse my 42 project portfolio](https://github.com/el-ouajid/42-cursus)
 
 ## Technical skills
 
-- **Languages:** C, C++, JavaScript, SQL
-- **Backend:** Node.js, Fastify, REST APIs, Socket.IO, WebSockets
-- **Data:** PostgreSQL, MariaDB, Prisma ORM
-- **Systems & infrastructure:** Linux, TCP/IP, POSIX threads, Docker, Docker Compose, Nginx
-- **Development tools:** Git, Make, Valgrind
+- **Backend:** JavaScript, Node.js, Fastify, REST APIs, Socket.IO, WebSockets
+- **Data:** SQL, PostgreSQL, MariaDB, Prisma ORM
+- **Systems:** C, C++, Linux, TCP/IP, POSIX threads
+- **Tools and infrastructure:** Docker, Docker Compose, Nginx, Git, Make, Valgrind
 
-## Opportunities
-
-Available immediately for software engineering internships and junior roles. Open to remote work and international relocation.
+I'm available for software engineering internships and junior roles, including remote work and roles that require international relocation.
