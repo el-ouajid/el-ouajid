@@ -1,25 +1,23 @@
 # Mohamed Amine EL OUAJID
 
-I'm a software engineering student at 1337 (42 Network) in Morocco, focused on backend development and systems programming.
+I'm a software engineering student at 1337 (42 Network) in Morocco. I'm looking for backend software engineering internships and junior roles, including remote opportunities and roles abroad.
 
-On **TaskFlow**, a team work-management platform, I contributed to real-time backend communication, Prisma integration, notifications, and analytics. In my systems coursework, I've worked with TCP sockets, Unix processes, POSIX signals, and Docker Compose.
+## Backend experience
+
+I'm the technical lead on **TaskFlow**, a team project for managing work across teams. My backend contributions include real-time updates and notifications with Socket.IO, integrating Prisma with PostgreSQL, and analytics. The stack uses JavaScript, Node.js, and Fastify.
 
 ## Selected projects
 
-| Project | What to look at |
+| Project | What I worked on |
 | --- | --- |
-| [ft_irc](https://github.com/el-ouajid/FT_IRC) | A C++98 IRC server that manages TCP connections, client registration, channels, and messages. |
-| [MiniShell](https://github.com/el-ouajid/MiniShell) | A collaborative Unix shell in C with command parsing, environment expansion, pipelines, and redirections. |
-| [Minitalk](https://github.com/el-ouajid/Minitalk) | A pair of C programs that transmit text between local processes using POSIX signals. |
-| [Push Swap](https://github.com/el-ouajid/push-swap) | A sorting program in C that orders integers using two stacks and a restricted set of operations. |
+| [Inception](https://github.com/el-ouajid/Inception) | Built a WordPress stack from Debian-based Dockerfiles. Nginx terminates HTTPS, PHP-FPM runs WordPress, and MariaDB and WordPress data persist across restarts. |
+| [ft_irc](https://github.com/el-ouajid/FT_IRC) | Built a C++98 IRC server that uses TCP sockets and `poll` to handle multiple clients, channel membership, and messages. |
+| [MiniShell](https://github.com/el-ouajid/MiniShell) | Collaborated on a Unix shell in C with environment expansion, built-ins, pipelines, and redirections. |
+| [Minitalk](https://github.com/el-ouajid/Minitalk) | Wrote a C client and server that exchange text between local processes using POSIX signals. |
 
-[Browse my 42 project portfolio](https://github.com/el-ouajid/42-cursus)
+[Browse more 42 projects](https://github.com/el-ouajid/42-cursus)
 
-## Technical skills
+## Tools I use
 
-- **Backend:** JavaScript, Node.js, Fastify, REST APIs, Socket.IO, WebSockets
-- **Data:** SQL, PostgreSQL, MariaDB, Prisma ORM
-- **Systems:** C, C++, Linux, TCP/IP, POSIX threads
-- **Tools and infrastructure:** Docker, Docker Compose, Nginx, Git, Make, Valgrind
-
-I'm available for software engineering internships and junior roles, including remote work and roles that require international relocation.
+- **Backend and data:** JavaScript, Node.js, Fastify, REST APIs, Socket.IO, SQL, PostgreSQL, Prisma
+- **Systems and infrastructure:** C, C++, Linux, TCP/IP, Docker Compose, Nginx, MariaDB, Git, Make
