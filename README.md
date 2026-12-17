@@ -13,6 +13,7 @@ I'm the technical lead on **TaskFlow**, a team project for managing work across 
 | [Inception](https://github.com/el-ouajid/Inception) | Built a WordPress stack from Debian-based Dockerfiles. Nginx terminates HTTPS, PHP-FPM runs WordPress, and MariaDB and WordPress data persist across restarts. |
 | [ft_irc](https://github.com/el-ouajid/FT_IRC) | Built a C++98 IRC server that uses TCP sockets and `poll` to handle multiple clients, channel membership, and messages. |
 | [MiniShell](https://github.com/el-ouajid/MiniShell) | Collaborated on a Unix shell in C with environment expansion, built-ins, pipelines, and redirections. |
+| [Philosophers](https://github.com/el-ouajid/philosophers) | Built a C simulation that coordinates POSIX threads with mutexes and monitors meal deadlines. |
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | Wrote a C client and server that exchange text between local processes using POSIX signals. |
 
 [Browse more 42 projects](https://github.com/el-ouajid/42-cursus)
