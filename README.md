@@ -1,6 +1,6 @@
 # Mohamed Amine EL OUAJID
 
-I'm a software engineering student at 1337 (42 Network) in Morocco. I'm looking for backend software engineering internships and junior roles, including remote opportunities and roles abroad.
+I'm a software engineering student at 1337 (42 Network) in Morocco and hold a two-year diploma in Full Stack Web Development from OFPPT. I'm looking for backend software engineering internships and junior roles, including remote opportunities and roles abroad.
 
 ## Backend experience
 
@@ -17,6 +17,11 @@ I'm the technical lead on **TaskFlow**, a team project for managing work across 
 | [Minitalk](https://github.com/el-ouajid/Minitalk) | Wrote a C client and server that exchange text between local processes using POSIX signals. |
 
 [Browse more 42 projects](https://github.com/el-ouajid/42-cursus)
+
+## Education
+
+- **1337 (42 Network), Morocco** — Software Engineering | 2024–Present
+- **OFPPT, Morocco** — Two-Year Diploma in Full Stack Web Development
 
 ## Tools I use
 
