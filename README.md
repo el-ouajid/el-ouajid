@@ -29,4 +29,6 @@ As technical lead on a four-person project at 1337, I worked on the data model, 
 
 ## Background
 
-I completed the Common Core at **1337 (42 Network)**. I also volunteered with **AIESEC in Benguerir**, helping young people in Morocco find internships abroad.
+I spent two years at **[1337 Coding School](https://www.um6p.ma/ecole-1337)**, part of UM6P and the 42 Network, where I completed the Common Core. We learned by building software and reviewing each other’s code. For our shell project, that meant being able to explain where each pipe was opened, which process used it, and when to close it.
+
+I also volunteered with **AIESEC in Benguerir**, helping young people in Morocco find internships abroad.
