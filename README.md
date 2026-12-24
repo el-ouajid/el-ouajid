@@ -1,6 +1,6 @@
 # Mohamed Amine El Ouajid
 
-I’m a software developer based in Morocco. I started with C on Linux, building a shell and tracing how data moves between processes. I now build web services and systems software.
+I’m a software engineer based in Morocco. I started with C on Linux, building a shell and tracing how data moves between processes. I now build web services and systems software.
 
 **Open to junior software engineering roles and paid internships of 4–6 months.** I can work remotely from Morocco or on site in Morocco or abroad.
 
